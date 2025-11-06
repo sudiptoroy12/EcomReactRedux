@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+::-webkit-scrollbar {
+  scrollbar-width:none ; 
+}
+html {
+  scroll-behavior: smooth;
+  
+}
+.dark{
+  background-color: black;
+  color:white;
+}
+.light{
+  background-color: #ece8f9;
+  color: black;
+}
+
+
+@media only screen and (max-width: 800px) and (min-width: 400px)   {
+  .container {
+   width: 200px;
+    }
+
+}
+
+
